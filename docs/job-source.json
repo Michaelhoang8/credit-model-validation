@@ -1,0 +1,11 @@
+{
+  "employer": "Affirm",
+  "role": "Machine Learning Engineer II (ROA + LTV ML)",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8033261003",
+  "verified_on_utc": "2026-11-29",
+  "verification": "Official employer Greenhouse posting and application form were available when reviewed.",
+  "location": "Remote Canada; Alberta explicitly eligible",
+  "experience": "2+ years of relevant experience or a relevant PhD",
+  "summary": "The role builds predictive ML systems for financial outcomes and emphasizes probabilistic models, generalized linear models, gradient boosting, calibration, Python and reliable training/serving pipelines. This project demonstrates those local technical practices with public historical data; it does not claim Affirm experience, production scale, lifetime-value modeling or Canadian population validity.",
+  "status_limit": "Vacancy status can change. The older closed underwriting listing is not this project's reference."
+}

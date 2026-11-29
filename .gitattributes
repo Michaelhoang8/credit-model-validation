@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.js text eol=lf
+*.zip binary
+*.xls binary
+*.skops binary
+*.png binary
+*.mp4 binary
