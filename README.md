@@ -4,7 +4,9 @@ A reproducible ML evaluation and release workflow built around **30,000 real cre
 
 The project is mapped to [Affirm's Machine Learning Engineer II (ROA + LTV ML) role in Canada](https://job-boards.greenhouse.io/affirm/jobs/8033261003). It demonstrates the posting's probabilistic modeling, calibration, Python and reliable ML systems requirements. This is independent educational work with historical Taiwan data, not employer work or a Canadian lending model.
 
-![Calibration review with observed rates, sample counts and uncertainty](docs/evidence/calibration.png)
+![Calibration curve: predicted versus observed default rate, with confidence whiskers](docs/evidence/readme-hero.png)
+
+<sub>[Full screen](docs/evidence/calibration.png)</sub>
 
 [Watch the actual browser walkthrough](docs/evidence/review-walkthrough.mp4) · [Experiment design](docs/experiment.md) · [Model card](docs/model-card.md) · [Interview guide](docs/interview-guide.md)
 

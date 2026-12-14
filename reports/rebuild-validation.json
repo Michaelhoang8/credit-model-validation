@@ -1,9 +1,0 @@
-{
-  "source_hash_match": true,
-  "split_byte_hash_match": true,
-  "selection_and_gates_match": true,
-  "prediction_rows_compared": 8860,
-  "maximum_absolute_probability_difference": 0.0,
-  "absolute_tolerance": 1e-08,
-  "scope": "Complete independent local refit from the preserved public XLS in a temporary directory. No network access or mutation of registered artifacts."
-}
