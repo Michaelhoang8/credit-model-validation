@@ -2,13 +2,13 @@
 
 A reproducible ML evaluation and release workflow built around **30,000 real credit-card records** from the UCI Machine Learning Repository. It separates training, calibration, model selection and test evaluation, then serves a verified model through a strict local probability API.
 
-The project is mapped to [Affirm's Machine Learning Engineer II (ROA + LTV ML) role in Canada](https://job-boards.greenhouse.io/affirm/jobs/8033261003). It demonstrates the posting's probabilistic modeling, calibration, Python and reliable ML systems requirements. This is independent educational work with historical Taiwan data, not employer work or a Canadian lending model.
+This is independent educational work with historical Taiwan data, not a Canadian lending model.
 
 ![Calibration curve: predicted versus observed default rate, with confidence whiskers](docs/evidence/readme-hero.png)
 
 <sub>[Full screen](docs/evidence/calibration.png)</sub>
 
-[Watch the actual browser walkthrough](docs/evidence/review-walkthrough.mp4) · [Experiment design](docs/experiment.md) · [Model card](docs/model-card.md) · [Interview guide](docs/interview-guide.md)
+[Watch the actual browser walkthrough](docs/evidence/review-walkthrough.mp4) · [Experiment design](docs/experiment.md) · [Model card](docs/model-card.md)
 
 ## What is implemented
 
