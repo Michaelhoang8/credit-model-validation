@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#2a2b55" />
+    <meta name="description" content="How much should an insurer set aside for claims it has not finished paying? Tested on real insurers whose bills have since come in." />
+    <title>The bill that hasn't arrived</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%232a2b55'/%3E%3Cpath d='M3 3h4v4H3zM9 9h4v4H9zM3 9h4v4H3z' fill='%23ffc861'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>The bill that hasn't arrived</h1>
+      <p>
+        When a car crash happens, the insurer may still be paying for it ten years later. So it has
+        to guess the total and keep that money aside. These are real American insurers as they stood
+        at the end of 2007. Move time forward and see who guessed right.
+      </p>
+      <a href="../">Credit model</a>
+    </header>
+    <main>
+      <section class="stage" aria-label="One insurer's claims">
+        <div class="building">
+          <div class="sign">
+            <h2 id="name"></h2>
+            <p id="line"></p>
+          </div>
+          <div class="windows">
+            <div id="facade" role="img"></div>
+            <div class="ages" aria-hidden="true"><span>Year of accident</span><i>1st year</i><i>5th year</i><i>10th year of paying</i></div>
+          </div>
+          <ul class="key">
+            <li><b class="known"></b>Known at the time</li>
+            <li><b class="guess"></b>Our guess</li>
+            <li><b class="high"></b>Came in higher</li>
+            <li><b class="low"></b>Came in lower</li>
+          </ul>
+        </div>
+        <div class="answer">
+          <div class="time">
+            <label for="year">End of <output id="when">2007</output></label>
+            <button id="play">Let the years pass</button>
+            <input id="year" type="range" min="0" max="9" value="0" step="1" />
+          </div>
+          <div id="bars"></div>
+          <p id="verdict" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="city" aria-labelledby="city-title">
+        <div class="city-head">
+          <h2 id="city-title">Pick another insurer</h2>
+          <label class="find">Find <input id="find" type="search" list="names" autocomplete="off" /></label>
+          <p class="roofs"><b class="high"></b>Ran short <b class="low"></b>Had more than it needed <b class="even"></b>About right. Taller buildings held more money.</p>
+          <div id="lines" role="group" aria-label="Type of insurance"></div>
+          <datalist id="names"></datalist>
+        </div>
+        <div class="skyline-scroll"><svg id="skyline" role="group" aria-label="Insurers, taller means more money still to pay"></svg></div>
+        <p id="hover" class="hover"></p>
+      </section>
+      <section class="proof">
+        <h2>Is the guess any good?</h2>
+        <p class="lead" id="lead"></p>
+        <div class="proof-grid">
+          <div>
+            <h3>How far off, by type of insurance</h3>
+            <p>Typical miss, as a share of the premiums customers paid. Shorter is better.</p>
+            <div id="by-line"></div>
+          </div>
+          <div>
+            <h3>When we say "80% sure"</h3>
+            <p>Share of insurers whose real cost landed inside the range.</p>
+            <div id="coverage"></div>
+          </div>
+        </div>
+      </section>
+      <section class="how">
+        <h2>How the guess is made</h2>
+        <ol>
+          <li><b>Look at how old claims grew.</b> If bills from 2000 doubled between their first and second year, this year's will probably do something similar. Actuaries call this the chain ladder.</li>
+          <li><b>Don't trust small numbers.</b> A tiny insurer's own history is mostly luck, so its pattern is mixed with everyone else's. The bigger the insurer, the more its own history counts.</li>
+          <li><b>Steady the newest years.</b> A year that has only just started says little, so the guess leans on premiums at first and on real claims as they come in.</li>
+          <li><b>Learn how wrong you usually are.</b> The textbook error range was too narrow in the 1990s. We widened it until it was honest there, then checked it on the 2000s.</li>
+        </ol>
+        <p>
+          Every choice was made on claims from 1988 to 1997 and written down before looking at 1998 to
+          2007. "Really cost" is the insurer's own count ten years in, including what it still
+          expected to pay. Insurers often keep extra on purpose, so holding more than needed is not
+          a mistake in itself. Only insurers that sold a line in all ten years are here.
+        </p>
+        <p>Figures: annual statements filed with US regulators, compiled for the Casualty Actuarial Society by Glenn Meyers and Peng Shi. Net of reinsurance.</p>
+      </section>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

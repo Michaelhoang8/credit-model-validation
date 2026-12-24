@@ -14,6 +14,18 @@ from .registry import ConflictError, initialize
 from .source import ROOT
 from .training import probability
 
+RESERVE_FILES = {
+    "/reserves/": ("index.html", "text/html; charset=utf-8"),
+    "/reserves/app.js": ("app.js", "text/javascript; charset=utf-8"),
+    "/reserves/style.css": ("style.css", "text/css; charset=utf-8"),
+    "/reserves/data.json": ("data.json", "application/json"),
+    "/reserves/fonts/instrument-sans.woff2": (
+        "fonts/instrument-sans.woff2",
+        "font/woff2",
+    ),
+    "/reserves/fonts/big-shoulders.woff2": ("fonts/big-shoulders.woff2", "font/woff2"),
+}
+
 
 def strict_json(raw):
     def unique(pairs):
@@ -152,6 +164,14 @@ def make_server(registry, port=0):
                     self.respond(
                         404, {"error": "Review artifact has not been generated"}
                     )
+            elif path == "/reserves":
+                self.send_response(308)
+                self.send_header("Location", "/reserves/")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+            elif path in RESERVE_FILES:
+                name, kind = RESERVE_FILES[path]
+                self.respond(200, (root / "web/reserves" / name).read_bytes(), kind)
             else:
                 self.respond(404, {"error": "Unknown endpoint"})
 

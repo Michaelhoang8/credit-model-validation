@@ -1,0 +1,26 @@
+{
+  "title": "Schedule P loss reserving data, accident years 1988-1997 and 1998-2007",
+  "compiled_by": "Glenn Meyers and Peng Shi, Casualty Actuarial Society, from NAIC annual statements",
+  "home": "https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p",
+  "copies_used": {
+    "1988-1997": "https://github.com/kevinykuo/insurance (data/schedule_p.rda, CC0 package)",
+    "1998-2007": "https://github.com/casact/chainladder-python 0.10.1 (clrd2025.csv, MPL-2.0 package)"
+  },
+  "cross_check": "All 42,845 cells of 1988-1997 that both packages carry agree exactly on premium, paid, incurred and bulk.",
+  "rows": 149550,
+  "units": "thousands of US dollars",
+  "columns": [
+    "book",
+    "line",
+    "code",
+    "name",
+    "year",
+    "age",
+    "premium",
+    "paid",
+    "incurred",
+    "bulk"
+  ],
+  "changes": "Columns renamed and the two decades stacked. No values changed.",
+  "sha256": "6e2ab03b4c39fa71da8e3fb64246beb5a724257823f195dc603734e44696e3a5"
+}

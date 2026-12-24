@@ -1,0 +1,145 @@
+{
+  "rule": "Lowest median miss, as a share of ten years of premium",
+  "evaluated": 1997,
+  "insurers": 273,
+  "chosen": "reported-blend-1000",
+  "range_level": 0.8,
+  "range_multiplier": 2.1971145182529774,
+  "textbook_multiplier": 1.2816,
+  "textbook_coverage": 0.575091575091575,
+  "scores": {
+    "booked": {
+      "typical_miss": 0.031146884357893534,
+      "average_miss": 0.04628228511980502,
+      "dollar_miss": 0.12256090569514401,
+      "total_ratio": 1.0818484195278153,
+      "short_share": 0.26373626373626374
+    },
+    "paid-ladder": {
+      "typical_miss": 0.031305647278585286,
+      "average_miss": 0.04876181460485895,
+      "dollar_miss": 0.18430068490621468,
+      "total_ratio": 1.1089022834399094,
+      "short_share": 0.315018315018315
+    },
+    "paid-cape-cod": {
+      "typical_miss": 0.030891754129551956,
+      "average_miss": 0.04397245316226837,
+      "dollar_miss": 0.212027496651415,
+      "total_ratio": 1.1356753409699802,
+      "short_share": 0.336996336996337
+    },
+    "paid-blend-0": {
+      "typical_miss": 0.029905252229252468,
+      "average_miss": 0.04313203461701921,
+      "dollar_miss": 0.18510283894029347,
+      "total_ratio": 1.1092859204559757,
+      "short_share": 0.3076923076923077
+    },
+    "paid-blend-1000": {
+      "typical_miss": 0.03380160534208566,
+      "average_miss": 0.043825982003830255,
+      "dollar_miss": 0.18590231357747194,
+      "total_ratio": 1.110474451748112,
+      "short_share": 0.2967032967032967
+    },
+    "paid-blend-3000": {
+      "typical_miss": 0.03667855325110079,
+      "average_miss": 0.046455467748912356,
+      "dollar_miss": 0.1875301373902223,
+      "total_ratio": 1.1115373681291099,
+      "short_share": 0.27472527472527475
+    },
+    "paid-blend-10000": {
+      "typical_miss": 0.038398708832154044,
+      "average_miss": 0.051424267362885835,
+      "dollar_miss": 0.1908118063030412,
+      "total_ratio": 1.1127413912345745,
+      "short_share": 0.2600732600732601
+    },
+    "paid-blend-30000": {
+      "typical_miss": 0.03965336138528165,
+      "average_miss": 0.05621167830751761,
+      "dollar_miss": 0.1956133767196724,
+      "total_ratio": 1.1129721489603686,
+      "short_share": 0.27106227106227104
+    },
+    "paid-blend-100000": {
+      "typical_miss": 0.04530810680300315,
+      "average_miss": 0.06058103361837438,
+      "dollar_miss": 0.20274817615955695,
+      "total_ratio": 1.1109939495566932,
+      "short_share": 0.2857142857142857
+    },
+    "paid-blend-300000": {
+      "typical_miss": 0.04713652346247975,
+      "average_miss": 0.06329751770385032,
+      "dollar_miss": 0.21097191942316315,
+      "total_ratio": 1.1072129186781274,
+      "short_share": 0.31135531135531136
+    },
+    "reported-ladder": {
+      "typical_miss": 0.020858067337068527,
+      "average_miss": 0.03518787172957868,
+      "dollar_miss": 0.10104836673031113,
+      "total_ratio": 0.9992079302150565,
+      "short_share": 0.5164835164835165
+    },
+    "reported-cape-cod": {
+      "typical_miss": 0.021131714203776877,
+      "average_miss": 0.03180948090920587,
+      "dollar_miss": 0.10985831949535026,
+      "total_ratio": 1.0216875991165184,
+      "short_share": 0.5054945054945055
+    },
+    "reported-blend-0": {
+      "typical_miss": 0.020880744198705798,
+      "average_miss": 0.03308816869078535,
+      "dollar_miss": 0.09916586403344547,
+      "total_ratio": 1.0015880789169833,
+      "short_share": 0.5164835164835165
+    },
+    "reported-blend-1000": {
+      "typical_miss": 0.01951427830628139,
+      "average_miss": 0.0321476460398381,
+      "dollar_miss": 0.09853729606862943,
+      "total_ratio": 1.0021501926124765,
+      "short_share": 0.4908424908424908
+    },
+    "reported-blend-3000": {
+      "typical_miss": 0.021026035556080135,
+      "average_miss": 0.03228961980764107,
+      "dollar_miss": 0.09815208813737826,
+      "total_ratio": 1.0030529832672723,
+      "short_share": 0.4358974358974359
+    },
+    "reported-blend-10000": {
+      "typical_miss": 0.023195983933856305,
+      "average_miss": 0.034859426431442644,
+      "dollar_miss": 0.09854942509793883,
+      "total_ratio": 1.005220412099027,
+      "short_share": 0.3992673992673993
+    },
+    "reported-blend-30000": {
+      "typical_miss": 0.026779442329584437,
+      "average_miss": 0.0383963100579897,
+      "dollar_miss": 0.09973029192644324,
+      "total_ratio": 1.0087638666731298,
+      "short_share": 0.3882783882783883
+    },
+    "reported-blend-100000": {
+      "typical_miss": 0.03075276248487313,
+      "average_miss": 0.04256293741497509,
+      "dollar_miss": 0.10215786849014652,
+      "total_ratio": 1.0141111965284795,
+      "short_share": 0.3772893772893773
+    },
+    "reported-blend-300000": {
+      "typical_miss": 0.03501326080909027,
+      "average_miss": 0.04559745716053834,
+      "dollar_miss": 0.10618007778689868,
+      "total_ratio": 1.0183677073996316,
+      "short_share": 0.3516483516483517
+    }
+  }
+}

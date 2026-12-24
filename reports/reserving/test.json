@@ -1,0 +1,211 @@
+{
+  "evaluated": 2007,
+  "insurers": 287,
+  "chosen": "reported-blend-1000",
+  "score": {
+    "typical_miss": 0.02036068185808179,
+    "average_miss": 0.042186741375049186,
+    "dollar_miss": 0.11291982352230812,
+    "total_ratio": 0.9767222695482612,
+    "short_share": 0.3902439024390244
+  },
+  "booked": {
+    "typical_miss": 0.02848258295014721,
+    "average_miss": 0.049943555527684313,
+    "dollar_miss": 0.11519308417346663,
+    "total_ratio": 1.0747605988724476,
+    "short_share": 0.21951219512195122
+  },
+  "model_closer_share": 0.5958188153310104,
+  "median_gain_interval": [
+    0.0028081850565558663,
+    0.007352196833864264
+  ],
+  "range_coverage": 0.7979094076655052,
+  "textbook_coverage": 0.6097560975609756,
+  "every_method": {
+    "booked": {
+      "typical_miss": 0.02848258295014721,
+      "average_miss": 0.049943555527684313,
+      "dollar_miss": 0.11519308417346663,
+      "total_ratio": 1.0747605988724476,
+      "short_share": 0.21951219512195122
+    },
+    "paid-ladder": {
+      "typical_miss": 0.027265898424974986,
+      "average_miss": 0.06961006734287609,
+      "dollar_miss": 0.12780004007898402,
+      "total_ratio": 0.9721280152093854,
+      "short_share": 0.4878048780487805
+    },
+    "paid-cape-cod": {
+      "typical_miss": 0.026279981260970416,
+      "average_miss": 0.0498657213529217,
+      "dollar_miss": 0.11329749707924096,
+      "total_ratio": 1.039861996536818,
+      "short_share": 0.3832752613240418
+    },
+    "paid-blend-0": {
+      "typical_miss": 0.025541116874614155,
+      "average_miss": 0.04784176861478465,
+      "dollar_miss": 0.10506435929401527,
+      "total_ratio": 1.0067864644779136,
+      "short_share": 0.41114982578397213
+    },
+    "paid-blend-1000": {
+      "typical_miss": 0.02730250950850996,
+      "average_miss": 0.04567976376405044,
+      "dollar_miss": 0.10333875968789422,
+      "total_ratio": 1.0056596156301518,
+      "short_share": 0.3797909407665505
+    },
+    "paid-blend-3000": {
+      "typical_miss": 0.023494184704174803,
+      "average_miss": 0.046429557283505736,
+      "dollar_miss": 0.10275907053390651,
+      "total_ratio": 1.0048525862417539,
+      "short_share": 0.37630662020905925
+    },
+    "paid-blend-10000": {
+      "typical_miss": 0.025304006450278305,
+      "average_miss": 0.04880354744744831,
+      "dollar_miss": 0.10293166246935148,
+      "total_ratio": 1.0029597910449835,
+      "short_share": 0.3588850174216028
+    },
+    "paid-blend-30000": {
+      "typical_miss": 0.028331525045915663,
+      "average_miss": 0.051651502865422555,
+      "dollar_miss": 0.10379608468732494,
+      "total_ratio": 0.9995852663090065,
+      "short_share": 0.3623693379790941
+    },
+    "paid-blend-100000": {
+      "typical_miss": 0.03121785363526098,
+      "average_miss": 0.05470109358856608,
+      "dollar_miss": 0.10749325939268084,
+      "total_ratio": 0.9936572080288201,
+      "short_share": 0.37630662020905925
+    },
+    "paid-blend-300000": {
+      "typical_miss": 0.0331475837539406,
+      "average_miss": 0.057091942524587456,
+      "dollar_miss": 0.11798883679410159,
+      "total_ratio": 0.9875482046875456,
+      "short_share": 0.3797909407665505
+    },
+    "reported-ladder": {
+      "typical_miss": 0.02283223305928214,
+      "average_miss": 0.06760307510321234,
+      "dollar_miss": 0.11736481686948198,
+      "total_ratio": 0.9613799192471285,
+      "short_share": 0.4564459930313589
+    },
+    "reported-cape-cod": {
+      "typical_miss": 0.021425496533927172,
+      "average_miss": 0.044966558241341596,
+      "dollar_miss": 0.1010299081300227,
+      "total_ratio": 1.0010574126951381,
+      "short_share": 0.3902439024390244
+    },
+    "reported-blend-0": {
+      "typical_miss": 0.021699452595079362,
+      "average_miss": 0.04644339362607094,
+      "dollar_miss": 0.11393421188638436,
+      "total_ratio": 0.9761056973733685,
+      "short_share": 0.43205574912891986
+    },
+    "reported-blend-1000": {
+      "typical_miss": 0.02036068185808179,
+      "average_miss": 0.042186741375049186,
+      "dollar_miss": 0.11291982352230812,
+      "total_ratio": 0.9767222695482612,
+      "short_share": 0.3902439024390244
+    },
+    "reported-blend-3000": {
+      "typical_miss": 0.02002606444545767,
+      "average_miss": 0.04129200072821703,
+      "dollar_miss": 0.11243124608337414,
+      "total_ratio": 0.9768471226684325,
+      "short_share": 0.36585365853658536
+    },
+    "reported-blend-10000": {
+      "typical_miss": 0.022885847531073072,
+      "average_miss": 0.04219624678643699,
+      "dollar_miss": 0.11321385843851979,
+      "total_ratio": 0.9776697251397003,
+      "short_share": 0.30313588850174217
+    },
+    "reported-blend-30000": {
+      "typical_miss": 0.027447321882548028,
+      "average_miss": 0.04581870230574501,
+      "dollar_miss": 0.11739885128224183,
+      "total_ratio": 0.9792745854164749,
+      "short_share": 0.2926829268292683
+    },
+    "reported-blend-100000": {
+      "typical_miss": 0.033011050521431884,
+      "average_miss": 0.050006244836933625,
+      "dollar_miss": 0.12435194857099499,
+      "total_ratio": 0.9813146525541041,
+      "short_share": 0.26480836236933797
+    },
+    "reported-blend-300000": {
+      "typical_miss": 0.03451075483663862,
+      "average_miss": 0.05325797984429924,
+      "dollar_miss": 0.13400645314625384,
+      "total_ratio": 0.9824856136888439,
+      "short_share": 0.2682926829268293
+    }
+  },
+  "by_line": {
+    "ppauto": {
+      "insurers": 84,
+      "needed": 19727620.0,
+      "booked": 20689458.0,
+      "model": 18678124.026592083,
+      "booked_miss": 0.013509623726038578,
+      "model_miss": 0.009410399236600699
+    },
+    "comauto": {
+      "insurers": 69,
+      "needed": 2329587.0,
+      "booked": 2340616.0,
+      "model": 2298198.1971028643,
+      "booked_miss": 0.02944640753828033,
+      "model_miss": 0.0161091339909726
+    },
+    "wkcomp": {
+      "insurers": 37,
+      "needed": 4253644.0,
+      "booked": 4620843.0,
+      "model": 4383300.6888511665,
+      "booked_miss": 0.03592003322919112,
+      "model_miss": 0.044196974043333545
+    },
+    "othliab": {
+      "insurers": 77,
+      "needed": 2933135.0,
+      "booked": 3432361.0,
+      "model": 3009212.847166726,
+      "booked_miss": 0.04572610294117647,
+      "model_miss": 0.030058709784092683
+    },
+    "medmal": {
+      "insurers": 10,
+      "needed": 756091.0,
+      "booked": 1109957.0,
+      "model": 878759.7636841612,
+      "booked_miss": 0.1153091580447988,
+      "model_miss": 0.07195152894686116
+    },
+    "prodliab": {
+      "insurers": 10,
+      "needed": 145040.0,
+      "booked": 205549.0,
+      "model": 195811.56864087246,
+      "booked_miss": 0.08709906789020935,
+      "model_miss": 0.03909618590688617
+    }
+  }
+}
