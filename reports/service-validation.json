@@ -1,0 +1,171 @@
+{
+  "measured_at_utc": "2026-11-29T04:04:38.413101+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+  },
+  "method": "Single client, sequential HTTP over loopback; 100 requests per batch size after 5 warmups. Includes JSON, source/artifact integrity hashing and HTTP transport. No external network or load-capacity claim.",
+  "checks": [
+    {
+      "name": "Baseline HTTP parity",
+      "passed": true
+    },
+    {
+      "name": "Selected model HTTP parity",
+      "passed": true
+    },
+    {
+      "name": "Stale generation returns 409",
+      "passed": true
+    },
+    {
+      "name": "Interrupted rollback leaves pointer and history unchanged",
+      "passed": true
+    },
+    {
+      "name": "Warm cached model fails closed after byte corruption",
+      "passed": true
+    },
+    {
+      "name": "Health reflects corrupted artifact",
+      "passed": true
+    },
+    {
+      "name": "Rollback restores original probabilities",
+      "passed": true
+    },
+    {
+      "name": "Health is ready after recovery",
+      "passed": true
+    },
+    {
+      "name": "Reject protected attribute",
+      "passed": true
+    },
+    {
+      "name": "Reject missing feature",
+      "passed": true
+    },
+    {
+      "name": "Reject boolean value",
+      "passed": true
+    },
+    {
+      "name": "Reject null value",
+      "passed": true
+    },
+    {
+      "name": "Reject unknown source code",
+      "passed": true
+    },
+    {
+      "name": "Reject oversized batch",
+      "passed": true
+    },
+    {
+      "name": "Reject wrong schema",
+      "passed": true
+    },
+    {
+      "name": "Reject NaN",
+      "passed": true
+    },
+    {
+      "name": "Reject infinity",
+      "passed": true
+    },
+    {
+      "name": "Reject duplicate JSON key",
+      "passed": true
+    }
+  ],
+  "checks_passed": 18,
+  "rejected_examples": {
+    "protected attribute": {
+      "status": 400,
+      "error": "record 0 must contain exactly the 19 documented behavioral features"
+    },
+    "missing feature": {
+      "status": 400,
+      "error": "record 0 must contain exactly the 19 documented behavioral features"
+    },
+    "boolean value": {
+      "status": 400,
+      "error": "record 0.LIMIT_BAL must be a finite integer"
+    },
+    "null value": {
+      "status": 400,
+      "error": "record 0.LIMIT_BAL must be a finite integer"
+    },
+    "unknown source code": {
+      "status": 400,
+      "error": "record 0.PAY_0 has unsupported source code"
+    },
+    "oversized batch": {
+      "status": 400,
+      "error": "records must be a list containing 1 to 128 feature objects"
+    },
+    "wrong schema": {
+      "status": 400,
+      "error": "Unsupported schema version"
+    }
+  },
+  "latency": [
+    {
+      "batch_rows": 1,
+      "requests": 100,
+      "warmup_requests_excluded": 5,
+      "p50_ms": 13.239150022855029,
+      "p95_ms": 35.516349982935935,
+      "min_ms": 11.74749998608604,
+      "max_ms": 40.29539995826781,
+      "errors": 0
+    },
+    {
+      "batch_rows": 16,
+      "requests": 100,
+      "warmup_requests_excluded": 5,
+      "p50_ms": 15.82200001575984,
+      "p95_ms": 32.631005038274445,
+      "min_ms": 12.338200001977384,
+      "max_ms": 40.063499996904284,
+      "errors": 0
+    }
+  ],
+  "release_history": [
+    {
+      "generation": 1,
+      "action": "promote",
+      "previous_version": null,
+      "version": "logistic-v1",
+      "reason": "Controlled local baseline release",
+      "recorded_at_utc": "2026-11-29T04:04:34.438092+00:00"
+    },
+    {
+      "generation": 2,
+      "action": "promote",
+      "previous_version": "logistic-v1",
+      "version": "boosted-v1",
+      "reason": "Promote selection-split winner",
+      "recorded_at_utc": "2026-11-29T04:04:34.562037+00:00"
+    },
+    {
+      "generation": 3,
+      "action": "rollback",
+      "previous_version": "boosted-v1",
+      "version": "logistic-v1",
+      "reason": "Verified rollback to previously released baseline",
+      "recorded_at_utc": "2026-11-29T04:04:34.687562+00:00"
+    },
+    {
+      "generation": 4,
+      "action": "promote",
+      "previous_version": "logistic-v1",
+      "version": "boosted-v1",
+      "reason": "Restore selected local model after rollback drill",
+      "recorded_at_utc": "2026-11-29T04:04:34.772191+00:00"
+    }
+  ],
+  "fixture_scope": "Temporary local registry and byte corruption; original checked-in artifacts never modified."
+}

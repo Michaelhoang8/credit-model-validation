@@ -1,0 +1,141 @@
+{
+  "feature": "LIMIT_BAL",
+  "units": "New Taiwan dollars",
+  "reference_partition": "train",
+  "baseline": {
+    "psi": 0.007888559772646932,
+    "reference_rows": 18126,
+    "observed_rows": 2981,
+    "bins": [
+      {
+        "lower": null,
+        "upper": 30000.0,
+        "training_count": 1501,
+        "observed_count": 215
+      },
+      {
+        "lower": 30000.0,
+        "upper": 50000.0,
+        "training_count": 1071,
+        "observed_count": 182
+      },
+      {
+        "lower": 50000.0,
+        "upper": 70000.0,
+        "training_count": 2541,
+        "observed_count": 452
+      },
+      {
+        "lower": 70000.0,
+        "upper": 100000.0,
+        "training_count": 1755,
+        "observed_count": 297
+      },
+      {
+        "lower": 100000.0,
+        "upper": 140000.0,
+        "training_count": 1895,
+        "observed_count": 280
+      },
+      {
+        "lower": 140000.0,
+        "upper": 180000.0,
+        "training_count": 1885,
+        "observed_count": 322
+      },
+      {
+        "lower": 180000.0,
+        "upper": 210000.0,
+        "training_count": 1671,
+        "observed_count": 277
+      },
+      {
+        "lower": 210000.0,
+        "upper": 270000.0,
+        "training_count": 2037,
+        "observed_count": 364
+      },
+      {
+        "lower": 270000.0,
+        "upper": 360000.0,
+        "training_count": 1682,
+        "observed_count": 299
+      },
+      {
+        "lower": 360000.0,
+        "upper": null,
+        "training_count": 2088,
+        "observed_count": 293
+      }
+    ]
+  },
+  "controlled_fixture": {
+    "psi": 0.8783069003814963,
+    "reference_rows": 18126,
+    "observed_rows": 2981,
+    "bins": [
+      {
+        "lower": null,
+        "upper": 30000.0,
+        "training_count": 1501,
+        "observed_count": 55
+      },
+      {
+        "lower": 30000.0,
+        "upper": 50000.0,
+        "training_count": 1071,
+        "observed_count": 160
+      },
+      {
+        "lower": 50000.0,
+        "upper": 70000.0,
+        "training_count": 2541,
+        "observed_count": 162
+      },
+      {
+        "lower": 70000.0,
+        "upper": 100000.0,
+        "training_count": 1755,
+        "observed_count": 20
+      },
+      {
+        "lower": 100000.0,
+        "upper": 140000.0,
+        "training_count": 1895,
+        "observed_count": 452
+      },
+      {
+        "lower": 140000.0,
+        "upper": 180000.0,
+        "training_count": 1885,
+        "observed_count": 231
+      },
+      {
+        "lower": 180000.0,
+        "upper": 210000.0,
+        "training_count": 1671,
+        "observed_count": 155
+      },
+      {
+        "lower": 210000.0,
+        "upper": 270000.0,
+        "training_count": 2037,
+        "observed_count": 191
+      },
+      {
+        "lower": 270000.0,
+        "upper": 360000.0,
+        "training_count": 1682,
+        "observed_count": 322
+      },
+      {
+        "lower": 360000.0,
+        "upper": null,
+        "training_count": 2088,
+        "observed_count": 1233
+      }
+    ]
+  },
+  "fixture_transform": "Multiply selection-partition LIMIT_BAL by 2; all other fields unchanged. This is a deliberate test perturbation, not observed population drift.",
+  "method": "Population Stability Index on training-only quantile bins; duplicate edges merged, outside values retained, 1e-6 floor and renormalization. No universal PSI threshold or automatic promotion rule."
+}

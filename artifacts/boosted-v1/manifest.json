@@ -1,0 +1,105 @@
+{
+  "version": "boosted-v1",
+  "model_name": "boosted",
+  "format": "skops",
+  "artifact": "model.skops",
+  "artifact_sha256": "1578aab13a64ac6df58268d235028a7ce539dedd48ae2c505d9e22ae1598c5e7",
+  "schema_version": "credit-behavior-v1",
+  "feature_schema_sha256": "95d8f426b402e6aaf354bf3d1f8b34a4826f9219ebdc1cb37df2648b7c21bfb9",
+  "sklearn_version": "1.7.2",
+  "experiment_sha256": "ab78c147bb7b125a7806714689fe5b41b61bdd60913c2f9c8ca0c4549e766a68",
+  "split_manifest_sha256": "2291129903f43422f4abb6464ade14a2390c31bfe1f077e325eccfe967d74f6b",
+  "selection_decision_sha256": "25e85edee5b0bc45b3cf598ae54c387c6d4651269ef604886af058448aec983a",
+  "selected": true,
+  "promotion_gates": {
+    "selection_log_loss_better_than_constant": true,
+    "selection_auc_minimum": true,
+    "selection_brier_maximum": true
+  },
+  "untrusted_types_reported": [
+    "sklearn._loss.link.Interval",
+    "sklearn._loss.link.LogitLink",
+    "sklearn._loss.loss.HalfBinomialLoss",
+    "sklearn.ensemble._hist_gradient_boosting.binning._BinMapper",
+    "sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor"
+  ],
+  "source_workbook_sha256": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933",
+  "training_feature_ranges": {
+    "LIMIT_BAL": {
+      "min": 10000,
+      "max": 1000000
+    },
+    "BILL_AMT1": {
+      "min": -154973,
+      "max": 964511
+    },
+    "BILL_AMT2": {
+      "min": -69777,
+      "max": 983931
+    },
+    "BILL_AMT3": {
+      "min": -46127,
+      "max": 1664089
+    },
+    "BILL_AMT4": {
+      "min": -170000,
+      "max": 891586
+    },
+    "BILL_AMT5": {
+      "min": -61372,
+      "max": 927171
+    },
+    "BILL_AMT6": {
+      "min": -150953,
+      "max": 961664
+    },
+    "PAY_AMT1": {
+      "min": 0,
+      "max": 368199
+    },
+    "PAY_AMT2": {
+      "min": 0,
+      "max": 1684259
+    },
+    "PAY_AMT3": {
+      "min": 0,
+      "max": 896040
+    },
+    "PAY_AMT4": {
+      "min": 0,
+      "max": 497000
+    },
+    "PAY_AMT5": {
+      "min": 0,
+      "max": 417990
+    },
+    "PAY_AMT6": {
+      "min": 0,
+      "max": 527143
+    },
+    "PAY_0": {
+      "min": -2,
+      "max": 8
+    },
+    "PAY_2": {
+      "min": -2,
+      "max": 7
+    },
+    "PAY_3": {
+      "min": -2,
+      "max": 8
+    },
+    "PAY_4": {
+      "min": -2,
+      "max": 8
+    },
+    "PAY_5": {
+      "min": -2,
+      "max": 8
+    },
+    "PAY_6": {
+      "min": -2,
+      "max": 8
+    }
+  }
+}
