@@ -8,3 +8,6 @@
 *.skops binary
 *.png binary
 *.mp4 binary
+*.webp binary
+*.woff2 binary
+crystal/fonts/*.txt -text

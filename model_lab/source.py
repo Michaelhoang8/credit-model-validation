@@ -30,7 +30,7 @@ def fetch():
     with urlopen(
         Request(
             SOURCE,
-            headers={"User-Agent": "CreditModelValidation/1.0 educational portfolio"},
+            headers={"User-Agent": "CreditModelValidation/1.0 (educational)"},
         ),
         timeout=90,
     ) as response:

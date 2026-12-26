@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crystal ball or checklist?</title>
+<meta name="description" content="Who's going to miss their next payment? You, a four-question checklist and a full machine learning model all take a guess.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2318235a'/%3E%3Ccircle cx='16' cy='14' r='10' fill='%239be7f0'/%3E%3Cpath d='M7 28l3-6h12l3 6z' fill='%23f4bd3a'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Berkshire;src:url(data:font/woff2;base64,@@TITLE@@) format("woff2")}
+@font-face{font-family:Philo;src:url(data:font/woff2;base64,@@TEXT@@) format("woff2");font-weight:400}
+@font-face{font-family:Philo;src:url(data:font/woff2;base64,@@BOLD@@) format("woff2");font-weight:700}
+:root{--night:#18235a;--deep:#0f1740;--gold:#f4bd3a;--card:#fffdf4;--ink:#171b38;--rose:#d63a78;--mist:#9be7f0;--soft:#ccd5ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:#fff;font:400 21px/1.45 Philo,serif}
+h1,h2,.bk{font-family:Berkshire,serif;font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(38px,4.8vw,64px);color:var(--gold);margin-bottom:.3em}
+p{margin:0 0 .8em;max-width:62ch}
+a{color:var(--mist)}
+:focus-visible{outline:4px solid var(--mist);outline-offset:4px}
+main,.top,footer>div{max-width:1140px;margin:0 auto;padding:0 24px}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:center;padding-top:26px}
+h1{font-size:clamp(62px,9.4vw,134px);color:var(--gold)}
+.top p{font-size:25px;margin-top:22px;max-width:26em}
+#ball{display:block;width:100%}
+@keyframes swirl{to{transform:rotate(360deg)}}
+#ball .fog{animation:swirl 26s linear infinite;transform-origin:250px 210px}
+section{padding-top:66px}
+.deck{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:20px}
+.card{font:inherit;text-align:left;color:var(--ink);background:var(--card);border:0;padding:12px;cursor:pointer;border-radius:12px;position:relative}
+.card>span{display:block;border:2.5px solid var(--gold);border-radius:7px;padding:10px 12px 12px;height:100%}
+.card svg{display:block;width:64px;margin:0 auto 8px}
+.card dl{margin:0;font-size:17px;line-height:1.2}.card dt{color:#565b7c;margin-top:9px}.card dd{margin:0;font-weight:700;font-size:19px}.card dd.bad{color:#b41f5c}
+.card:hover:not(:disabled){transform:translateY(-7px)}.card:disabled{cursor:default}
+.card.mine{outline:6px solid var(--mist)}
+.card.gone{background:var(--rose)}.card.gone>span{background:var(--card)}
+.card em{position:absolute;left:50%;top:-14px;transform:translateX(-50%) rotate(-3deg);font:700 17px/1 Philo;background:var(--rose);color:#fff;padding:7px 12px 6px;white-space:nowrap}
+.card.fine em{background:#1d7b58}
+.row{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:24px}
+button.go{font:700 22px/1.1 Philo;background:var(--gold);color:var(--ink);border:0;padding:16px 25px 15px;border-radius:30px;cursor:pointer}button.go:hover:not(:disabled){background:#fff}button.go:disabled{background:#4b578f;color:#cdd5ff;cursor:default}
+#say{margin:0;font-size:22px;max-width:46em;min-height:3em}
+.calls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin:14px 0 20px}.calls output{font:700 42px/1 Philo;color:var(--mist);min-width:3em}
+input[type=range]{width:100%;accent-color:var(--gold);height:34px}
+.bar{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:18px;align-items:center;padding:9px 0}.bar div{position:relative;height:48px;background:var(--deep);border-radius:24px}.bar i{position:absolute;inset:0 auto 0 0;border-radius:24px;transition:width .35s}.bar b{position:absolute;top:9px;font:700 27px/1.1 Philo;white-space:nowrap}
+.make{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;margin-top:20px}
+.q{background:var(--card);color:var(--ink);padding:16px 20px 14px;margin-bottom:12px;border-radius:12px}.q>b{font-size:21px}
+.a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:8px}
+.step{display:grid;grid-template-columns:44px 40px 44px;align-items:center;text-align:center;font:700 26px/1 Philo}.step button{font:700 25px/1 Philo;width:44px;height:44px;border-radius:50%;border:2.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.step button:hover{background:var(--gold)}
+.big{font:700 clamp(60px,7vw,100px)/1.1 Philo;color:var(--mist);margin:0}
+.scores{width:100%;border-collapse:collapse;margin:14px 0 20px}.scores td,.scores th{text-align:right;padding:5px 0;border-bottom:2px solid #37437f;font-weight:400}.scores th{color:var(--soft)}.scores td:first-child,.scores th:first-child{text-align:left}
+footer{background:var(--deep);margin-top:88px;padding:46px 0 54px;font-size:18.5px}footer h2{font-size:40px;color:#fff}footer p{max-width:84ch}
+@media(max-width:900px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}.deck .card:last-child{grid-column:1/-1}.make{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){body{font-size:20px}main,.top,footer>div{padding-left:14px;padding-right:14px}.top{grid-template-columns:minmax(0,1fr)}#ball{max-width:330px;margin:0 auto}.bar{grid-template-columns:minmax(0,1fr);gap:4px}.card{padding:8px}.card>span{padding:8px 9px 10px}.card dl{font-size:16px}.card dd{font-size:17px}section{padding-top:52px}#say{min-height:6em}}
+@media(prefers-reduced-motion:reduce){#ball .fog{animation:none}.card:hover:not(:disabled){transform:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div><h1>Crystal ball or checklist?</h1><p>Some of these people will miss their next credit card payment. A computer model looked at everything. A checklist asked four questions. How much better is the model?</p></div><svg id="ball" viewBox="0 0 500 430" aria-hidden="true"></svg></header>
+<main>
+  <section style="padding-top:44px"><h2>Two of these five won't pay</h2>
+    <p>Real customers, real outcomes. Pick the two you'd phone today.</p>
+    <div class="deck" id="deck"></div>
+    <div class="row"><button class="go" id="next" type="button" disabled>Pick two</button><p id="say" aria-live="polite"></p></div></section>
+  <section><h2>The checklist nearly ties</h2>
+    <p>Say you can make 500 calls, and there are @@CUSTOMERS@@ customers. @@LATE@@ of them won't pay. The model finds <b>@@BALL@@</b> of those. The checklist finds <b>@@LIST@@</b>. Asking only “are they late right now?” finds <b>@@NOW@@</b>.</p>
+    <p>And calling whoever owes the most finds @@BILL@@. You'd do better picking names out of a hat.</p>
+    <div class="calls"><output id="calls" for="slide"></output><input id="slide" type="range" min="0" max="7" step="1" value="3" aria-label="How many calls you can make"></div>
+    <div id="race"></div>
+    <p style="margin-top:18px">The model pulls ahead once you can make more than about 750 calls. If you can't, a list anyone can read and explain may be the better buy.</p></section>
+  <section><h2>Write your own checklist</h2>
+    <p>Give each answer some points. Highest totals get called first. Tune it on the @@PRACTICE@@ practice customers, then try it once on people it's never met.</p>
+    <div class="make"><div id="questions"></div><div><p style="margin:0">With 500 calls, on people it's never met</p><p class="big" id="mine">?</p><p id="verdict" aria-live="polite"></p><div class="row" style="margin:0 0 22px"><button class="go" id="test" type="button">Try it on them</button><button class="go" id="save" type="button">Download it</button></div>
+    <table class="scores"><thead><tr><th>Points</th><th>Practice customers</th><th>Won't pay</th></tr></thead><tbody id="scores"></tbody></table></div></div></section>
+</main>
+<footer><div><h2>Good to know</h2>
+  <p>These are 30,000 credit card customers in Taiwan in 2005, with amounts in Taiwan dollars. “Won't pay” means they missed the next month's payment. It's one bank, one summer and a long time ago, so don't use these points on anyone today.</p>
+  <p>The checklist's points came from the practice customers only. Both it and the model are scored on customers neither had seen. When people tie on points, the count assumes you reach an even share of them.</p>
+  <p>Age, sex, marriage and schooling were never used. That alone doesn't make a list fair, and a phone call isn't the same as turning someone down. Lenders have to be able to say why, which is one more point for the checklist.</p>
+  <p>Data: Yeh, I. (2009), Default of Credit Card Clients, UCI Machine Learning Repository, <a href="https://doi.org/10.24432/C55S3H">doi.org/10.24432/C55S3H</a>, CC BY 4.0.</p>
+</div></footer>
+<script>
+const DATA = @@DATA@@;
+@@CODE@@
+</script>
+</body>
+</html>

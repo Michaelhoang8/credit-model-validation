@@ -3,44 +3,42 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#142d33" />
-    <title>Credit Model Validation</title>
+    <meta name="theme-color" content="#18235a" />
+    <title>Inside the crystal ball</title>
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <header>
       <div class="brand">
-        <span class="brand-mark" aria-hidden="true">∿</span>
         <div>
-          <h1>Credit model validation</h1>
-          <span>UCI / Taiwan / 2005</span>
+          <h1>Inside the crystal ball</h1>
         </div>
       </div>
       <div class="header-tools">
-        <span class="status"><i></i> Experiment 3502026</span
-        ><button id="source-button">Source & scope</button>
+        <button id="source-button">About the data</button>
       </div>
     </header>
     <nav aria-label="Review sections">
-      <button data-view="calibration" aria-current="page">Calibration</button>
-      <button data-view="experiment">Experiment</button>
-      <button data-view="audit">Error analysis</button>
-      <button data-view="serving">Release checks</button>
-      <button data-view="drift">Drift fixture</button>
-      <a class="elsewhere" href="reserves/">Insurance reserves</a>
+      <button data-view="calibration" aria-current="page">Is 30% really 30%?</button>
+      <button data-view="experiment">How it was tested</button>
+      <button data-view="audit">Who it gets wrong</button>
+      <button data-view="serving">When it breaks</button>
+      <button data-view="drift">When customers change</button>
+      <a class="elsewhere" href="crystal/">Crystal ball or checklist?</a>
+      <a href="reserves/">Insurance claims</a>
     </nav>
     <main id="app" aria-live="polite">
-      <p class="loading">Loading verified evaluation artifacts…</p>
+      <p class="loading">Loading…</p>
     </main>
     <footer>
-      <span>Historical evaluation · No lending decisions</span
-      ><button id="download">Download review data</button
-      ><span>Python · scikit-learn · skops · SQLite</span>
+      <span>For learning. Not for deciding on anyone’s loan.</span
+      ><button id="download">Download the results</button
+      >
     </footer>
     <dialog id="source-dialog" aria-labelledby="source-title">
-      <button class="close" aria-label="Close source details">×</button>
-      <p class="eyebrow">Dataset provenance</p>
-      <h2 id="source-title">30,000 published records</h2>
+      <button class="close" aria-label="Close">×</button>
+      
+      <h2 id="source-title">Where the customers came from</h2>
       <div id="source-detail"></div>
       <button class="primary close-source">Close</button>
     </dialog>

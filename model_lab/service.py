@@ -25,6 +25,13 @@ RESERVE_FILES = {
     ),
     "/reserves/fonts/big-shoulders.woff2": ("fonts/big-shoulders.woff2", "font/woff2"),
 }
+CRYSTAL_FILES = {
+    "/crystal/": ("crystal/index.html", "text/html; charset=utf-8"),
+    **{
+        f"/crystal/fonts/{name}.woff2": (f"crystal/fonts/{name}.woff2", "font/woff2")
+        for name in ("title", "text400", "text700")
+    },
+}
 
 
 def strict_json(raw):
@@ -164,11 +171,14 @@ def make_server(registry, port=0):
                     self.respond(
                         404, {"error": "Review artifact has not been generated"}
                     )
-            elif path == "/reserves":
+            elif path in {"/reserves", "/crystal"}:
                 self.send_response(308)
-                self.send_header("Location", "/reserves/")
+                self.send_header("Location", path + "/")
                 self.send_header("Content-Length", "0")
                 self.end_headers()
+            elif path in CRYSTAL_FILES and (root / CRYSTAL_FILES[path][0]).is_file():
+                name, kind = CRYSTAL_FILES[path]
+                self.respond(200, (root / name).read_bytes(), kind)
             elif path in RESERVE_FILES:
                 name, kind = RESERVE_FILES[path]
                 self.respond(200, (root / "web/reserves" / name).read_bytes(), kind)

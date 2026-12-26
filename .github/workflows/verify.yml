@@ -25,6 +25,13 @@ jobs:
         run: python scripts/check_invariants.py
       - name: Check the insurance reserving method and its retained results
         run: python -m unittest tests.test_reserving -v
+      - name: Race the checklist against the model
+        run: |
+          python -m crystal.measure
+          node --test crystal/*.test.mjs
+          python -m unittest tests.test_crystal -v
+          python crystal/browser_check.py
+          git diff --exit-code --stat crystal
       - name: Refit from accepted public snapshot without network access
         run: python scripts/verify_rebuild.py
       - name: Exercise real HTTP failures and rollback
@@ -38,11 +45,3 @@ jobs:
           trap 'kill "$SERVER_PID"' EXIT
           python scripts/wait_for_service.py
           python scripts/browser_review.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: evaluation-and-verification
-          path: |
-            reports/*validation.json
-            reports/locked-test-evaluation.json
-            reports/selection-decision.json
